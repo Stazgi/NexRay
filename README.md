@@ -1,2 +1,1 @@
-# Proxyma-Connect-iOS
-# Nexray
+# NexRay- iOS
